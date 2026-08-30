@@ -1,5 +1,7 @@
-[plugin]
-deps = []
+[[plugin.deps]]
+use = "yazi-rs/plugins:toggle-pane"
+rev = "c591a36"
+hash = "80d2f6e600b1432cc46feb63deca3573"
 
 [[flavor.deps]]
 use = "yazi-rs/flavors:catppuccin-mocha"
